@@ -1,0 +1,14 @@
+package com.taskflow.enums;
+
+public enum TaskStatus {
+    PENDING_REVIEW,
+    DEADLINE_REJECTED,
+    DEADLINE_APPROVED,
+    AVAILABLE,
+    IN_PROGRESS,
+    WAITING_UPDATE,
+    WAITING_ADMIN_REVIEW,
+    SUBMITTED,
+    REVIEW,
+    COMPLETED
+}
